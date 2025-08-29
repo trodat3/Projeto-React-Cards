@@ -9,21 +9,21 @@ function App() {
         id: 1,
         imageUrl: 'https://avatars.githubusercontent.com/u/131409431?s=400&u=4f25ffdd0e3d1bc686d9f983f1f9eca62bd0324f&v=4',
         name: 'João Pedro',
-        title: 'Engenharia de Software',
+        title: 'PEI: Protect +',
         githubProfile: 'https://github.com/trodat3'
     },
     {
         id: 2,
         imageUrl: 'https://avatars.githubusercontent.com/u/164879803?v=4',
         name: 'Levi Luz Sousa',
-        title: 'Engenharia de Software',
+        title: 'PEI: Protect +',
         githubProfile: 'https://github.com/livaibrr'
     },
     {
         id: 3,
         imageUrl: 'https://avatars.githubusercontent.com/u/126813502?v=4',
         name: 'Yara Fernandes',
-        title: 'Engenharia de Software',
+        title: 'PEI: Protect +',
         githubProfile: 'https://github.com/Yarafr'
     },
 ];
